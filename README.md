@@ -1,10 +1,10 @@
 # Metis Box — metisbox.com
 
-Static one-page website for Metis Box: private local AI hardware and white-glove on-site deployment for Chicago & the North Shore, IL.
+Static website for Metis Box: private local AI hardware and white-glove on-site deployment for Chicago & the North Shore, IL.
 
 ## Files
 
-- `index.html` — the single page (header, hero, Why Local AI, Turnkey Systems, How It Works, contact footer)
+- `index.html` — the home page (header, hero, Why Local AI, Turnkey Systems, How It Works, contact footer)
 - `styles.css` — all styling, including self-hosted `@font-face` rules
 - `favicon.svg` — site icon
 - `fonts/` — self-hosted Instrument Serif and Inter (woff2, SIL Open Font License); no third-party font requests
@@ -30,3 +30,5 @@ All calls to action are `mailto:db@metisbox.com` links.
 ## Editing
 
 Contact email, pricing, and copy live directly in `index.html`. Colors and type scale are CSS custom properties at the top of `styles.css`.
+
+The service-area pages are under /chicago-north-shore/ and the articles are under /articles/. When changing contact details or pricing, update every page and its JSON-LD, then update lastmod in sitemap.xml.
