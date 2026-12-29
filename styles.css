@@ -218,6 +218,11 @@ h2 em, h1 em { font-style: italic; color: var(--slate); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn .arrow { transition: none; } }
 
+@media (min-width: 561px) {
+  .footer-directory .footer-towns { columns: 2; column-gap: 32px; }
+  .footer-directory .footer-towns li { break-inside: avoid; margin: 0 0 8px; }
+}
+
 
 /* ---------- Local SEO subpages ---------- */
 .nav { gap: 28px; }
