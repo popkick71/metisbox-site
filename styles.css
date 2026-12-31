@@ -302,3 +302,8 @@ h2 em, h1 em { font-style: italic; color: var(--slate); }
 @media (max-width: 700px) {
   .featured-grid { grid-template-columns: 1fr; }
 }
+
+.featured-grid-three { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 880px) {
+  .featured-grid-three { grid-template-columns: 1fr; }
+}
