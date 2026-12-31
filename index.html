@@ -21,7 +21,10 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": [
+    "LocalBusiness",
+    "ProfessionalService"
+  ],
   "@id": "https://metisbox.com/#business",
   "name": "Metis Box",
   "url": "https://metisbox.com/",
@@ -31,27 +34,10 @@
     "@type": "Person",
     "name": "Dan Burke"
   },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "104 S Michigan Ave, Ste. 1100",
-    "addressLocality": "Chicago",
-    "addressRegion": "IL",
-    "postalCode": "60603",
-    "addressCountry": "US"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 41.8806,
-    "longitude": -87.6245
-  },
   "areaServed": [
     {
       "@type": "City",
-      "name": "Chicago, IL"
-    },
-    {
-      "@type": "City",
-      "name": "Evanston, IL"
+      "name": "Winnetka, IL"
     },
     {
       "@type": "City",
@@ -63,11 +49,11 @@
     },
     {
       "@type": "City",
-      "name": "Winnetka, IL"
+      "name": "Glencoe, IL"
     },
     {
       "@type": "City",
-      "name": "Glencoe, IL"
+      "name": "Evanston, IL"
     },
     {
       "@type": "City",
@@ -100,6 +86,10 @@
     {
       "@type": "City",
       "name": "Deerfield, IL"
+    },
+    {
+      "@type": "City",
+      "name": "Chicago, IL"
     }
   ],
   "priceRange": "$2,950–$16,600+",
@@ -276,7 +266,10 @@
         }
       }
     ]
-  }
+  },
+  "sameAs": [
+    "https://github.com/popkick71/metisbox-site"
+  ]
 }
   </script>
 </head>
@@ -317,7 +310,8 @@
               <a class="btn btn-primary" href="mailto:db@metisbox.com?subject=Metis%20Box%20Consultation">Request a Consultation <span class="arrow" aria-hidden="true">&rarr;</span></a>
               <a class="btn btn-ghost" href="#systems">Explore Systems</a>
             </div>
-            <p class="hero-note">Named for <em>metis</em>, the Greek word for practical intelligence.</p>
+            <p class="hero-note featured-note">Serving <a href="/chicago-north-shore/winnetka/">Winnetka</a>, <a href="/chicago-north-shore/wilmette/">Wilmette</a>, and the rest of the North Shore.</p>
+            <p class="hero-note" style="margin-top:8px">Named for <em>metis</em>, the Greek word for practical intelligence.</p>
           </div>
 
           <figure class="unit" style="margin:0">
@@ -379,6 +373,23 @@
             <li><span class="dot" aria-hidden="true"></span>Zero Cloud Data Leakage</li>
             <li><span class="dot" aria-hidden="true"></span>Chicago &amp; North Shore On-Site Setup</li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured communities -->
+    <section class="section subsec featured-towns" id="featured-communities" aria-labelledby="featured-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Winnetka &amp; Wilmette</p>
+            <h2 id="featured-title">Private AI setup <em>in your home.</em></h2>
+          </div>
+          <p class="lede">Explore what Metis Box installs, how an in-home visit works, and answers to common questions in Winnetka and Wilmette.</p>
+        </div>
+        <div class="link-grid featured-grid">
+          <a class="link-card" href="/chicago-north-shore/winnetka/"><span class="link-kicker">Winnetka, IL</span><h3>Private AI Setup in Winnetka, IL</h3><p>Custom local AI computers for homes and home offices near Hubbard Woods, East Elm, Indian Hill, and Green Bay Road.</p><span class="link-more">Explore private AI in Winnetka &rarr;</span></a>
+          <a class="link-card" href="/chicago-north-shore/wilmette/"><span class="link-kicker">Wilmette, IL</span><h3>Private AI Setup in Wilmette, IL</h3><p>Private AI for homes, home offices, and practices in east and west Wilmette, from Sheridan Road to West Lake Avenue.</p><span class="link-more">Explore private AI in Wilmette &rarr;</span></a>
         </div>
       </div>
     </section>
@@ -517,7 +528,7 @@
             <p class="eyebrow">Chicago &amp; North Shore</p>
             <h2 id="area-title">Private AI, installed <em>close to home.</em></h2>
           </div>
-          <p class="lede">From our headquarters in downtown Chicago, we install on-premise AI across the city and throughout the North Shore.</p>
+          <p class="lede">We install on-premise AI in homes and offices across Chicago and throughout the North Shore.</p>
         </div>
         <div class="link-grid">
           <a class="link-card" href="/chicago-north-shore/"><span class="link-kicker">Service Area</span><h3>Chicago &amp; the North Shore</h3><p>Private local AI installation for homes, family offices, and professional practices across every community we serve.</p><span class="link-more">Explore the service area &rarr;</span></a>
@@ -554,7 +565,7 @@
         <div class="contact-side">
           <p>Tell us a little about your home or office and what you'd like AI to help with. We'll reply to arrange a consultation.</p>
           <a class="contact-email" href="mailto:db@metisbox.com?subject=Metis%20Box%20Consultation">db@metisbox.com</a>
-          <p class="contact-meta">Headquartered at 104 S Michigan Ave, Ste. 1100, Chicago, IL 60603<br>Serving Chicago &amp; the North Shore</p>
+          <p class="contact-meta">On-site installation throughout Chicago &amp; the North Shore</p>
         </div>
       </div>
       <nav class="footer-directory" aria-label="Service areas and articles">

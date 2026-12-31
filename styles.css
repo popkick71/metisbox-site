@@ -292,3 +292,13 @@ h2 em, h1 em { font-style: italic; color: var(--slate); }
   .prose th, .prose td { padding: 10px; font-size: 14px; }
   .end-cta .btn { width: 100%; }
 }
+
+/* Local landing pages */
+.featured-grid { grid-template-columns: repeat(2, 1fr); }
+.featured-note a, .subhero .hero-note a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--brass); text-underline-offset: 3px; }
+.related-title + .featured-grid { margin-top: 32px; }
+.faq-item { border-bottom: 1px solid var(--line-strong); padding-bottom: 24px; }
+.faq-item h3 { margin: 0 0 12px; line-height: 1.2; }
+@media (max-width: 700px) {
+  .featured-grid { grid-template-columns: 1fr; }
+}
